@@ -11,7 +11,19 @@
 
 ---
 
-## 一、10 分钟上线
+## 一、当前状态（2026-12-01 已上线）
+
+| 页面 | 线上地址 |
+| --- | --- |
+| 落地页 | https://cq-ljj.github.io/palmrealm-site/ |
+| 隐私政策 | https://cq-ljj.github.io/palmrealm-site/privacy.html |
+| 用户协议 | https://cq-ljj.github.io/palmrealm-site/terms.html |
+| 账号注销 | https://cq-ljj.github.io/palmrealm-site/delete-account.html |
+
+仓库：`CQ-LJJ/palmrealm-site`（Public，GitHub Pages，Source = main / root，HTTPS 已强制）。
+源码在另一个仓库 `CQ-LJJ/palmrealm-android`（**Private**），两者互不包含。
+
+下面是当初从零部署的步骤，留作换域名或重建时参考。
 
 1. 登录 GitHub，新建仓库：名字 `palmrealm-site`，可见性 **Public**（免费版 Pages 只支持公开仓库），不要勾 README。
 2. 在本目录打开 PowerShell，执行（把 `<你的用户名>` 换掉）：
@@ -36,11 +48,12 @@ git push -u origin main
 
 ---
 
-## 二、上线前必须替换的 4 处
+## 二、联系邮箱（已完成）
 
-全站搜索 `REPLACE_ME@example.com`，换成真实可用邮箱（建议专用：`privacy@你的域名`）。出现在 `index.html`、`privacy.html`（中英各一处）、`delete-account.html`（中英各一处）。
+全站联系邮箱已统一为 **laujin@163.com**，原占位符 `REPLACE_ME@example.com` 已全部清除（共 10 处：可见文本 + `mailto:` 链接各算一处）。
 
-没有真实邮箱之前**不要提交审核**：Play 会点这个地址，退信或长期无人回会被判为无效通道。
+Play 会实际点这个地址，**务必保持可收信**；退信或长期无人回会被判为无效通道后驳回。
+以后有了公司域名，建议换成 `privacy@你的域名`，改完同步推一次即可，页面结构不用动。
 
 ---
 
